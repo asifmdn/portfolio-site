@@ -341,6 +341,52 @@
 
 
     <!-- Project 2 -->
+    <article class="project reveal">
+      <div class="project-info">
+        <div class="project-tags"><span class="tag tag-blue">PG Final Year Project</span><span class="tag">Full-stack · NLP</span></div>
+        <h3>Automated Answer Assessment System</h3>
+        <p class="project-desc">A web-based Learning Management System that <strong>automatically grades descriptive exam answers</strong> by comparing each student's response against the professor's model answer.</p>
+        <ul class="feature-list">
+          <li><svg class="ic"><use href="#i-users"/></svg><div><strong>Role-based access control.</strong> Separate workflows for Admins (manage professor and student accounts), Professors (create exams with model answers) and Students (take timed online exams).</div></li>
+          <li><svg class="ic"><use href="#i-brain"/></svg><div><strong>Multi-metric NLP scoring engine.</strong> On submission, the Flask backend combines SBERT semantic similarity, NLTK syntactic analysis and exact keyword matching into a weighted final score.</div></li>
+          <li><svg class="ic"><use href="#i-database"/></svg><div><strong>Persistent results.</strong> Exams, answers and scores are stored in PostgreSQL for review and reporting.</div></li>
+        </ul>
+        <ul class="tech">
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="">Python</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="">Flask</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="">HTML</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="">CSS</li>
+          <li><svg class="ic"><use href="#i-brain"/></svg>SBERT</li>
+          <li><svg class="ic"><use href="#i-brain"/></svg>NLTK</li>
+        </ul>
+        <div class="project-links"><a class="btn btn-dark btn-sm" data-link="repoLms" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg> Source code</a></div>
+      </div>
+
+      <div class="project-visual" aria-label="Diagram: how a student's answer is scored">
+        <div class="viz viz-lms">
+          <div class="viz-title">Scoring pipeline</div>
+          <div class="lms-inputs">
+            <div class="node"><svg class="ic"><use href="#i-file"/></svg>Student answer</div>
+            <div class="node"><svg class="ic"><use href="#i-key"/></svg>Model answer</div>
+          </div>
+          <div class="flow-arrow"><svg class="ic"><use href="#i-arrow-down"/></svg></div>
+          <div class="lms-metrics">
+            <div class="metric"><span class="m-label">SBERT · meaning</span><span class="m-bar"><i style="--w:86%"></i></span></div>
+            <div class="metric"><span class="m-label">NLTK · structure</span><span class="m-bar"><i style="--w:71%"></i></span></div>
+            <div class="metric"><span class="m-label">Keyword match</span><span class="m-bar"><i style="--w:78%"></i></span></div>
+          </div>
+          <div class="flow-arrow"><svg class="ic"><use href="#i-arrow-down"/></svg></div>
+          <div class="lms-result">
+            <div class="score"><span>Weighted score</span><strong>8.1<small>/10</small></strong></div>
+            <div class="node node-db"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="">Saved to PostgreSQL</div>
+          </div>
+          <p class="viz-note">Illustrative values</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
     <article class="project project-rev reveal">
       <div class="project-info">
         <div class="project-tags"><span class="tag tag-teal">UG Final Year Project</span><span class="tag">Full-stack · E-commerce</span></div>
@@ -383,52 +429,6 @@
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL">
             <span>users</span><span>books</span><span>cart</span><span>orders</span>
           </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Project 3 -->
-        <article class="project reveal">
-      <div class="project-info">
-        <div class="project-tags"><span class="tag tag-blue">PG Final Year Project</span><span class="tag">Full-stack · NLP</span></div>
-        <h3>Automated Answer Assessment System</h3>
-        <p class="project-desc">A web-based Learning Management System that <strong>automatically grades descriptive exam answers</strong> by comparing each student's response against the professor's model answer.</p>
-        <ul class="feature-list">
-          <li><svg class="ic"><use href="#i-users"/></svg><div><strong>Role-based access control.</strong> Separate workflows for Admins (manage professor and student accounts), Professors (create exams with model answers) and Students (take timed online exams).</div></li>
-          <li><svg class="ic"><use href="#i-brain"/></svg><div><strong>Multi-metric NLP scoring engine.</strong> On submission, the Flask backend combines SBERT semantic similarity, NLTK syntactic analysis and exact keyword matching into a weighted final score.</div></li>
-          <li><svg class="ic"><use href="#i-database"/></svg><div><strong>Persistent results.</strong> Exams, answers and scores are stored in PostgreSQL for review and reporting.</div></li>
-        </ul>
-        <ul class="tech">
-          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="">Python</li>
-          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="">Flask</li>
-          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</li>
-          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="">HTML</li>
-          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="">CSS</li>
-          <li><svg class="ic"><use href="#i-brain"/></svg>SBERT</li>
-          <li><svg class="ic"><use href="#i-brain"/></svg>NLTK</li>
-        </ul>
-        <div class="project-links"><a class="btn btn-dark btn-sm" data-link="repoLms" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg> Source code</a></div>
-      </div>
-
-      <div class="project-visual" aria-label="Diagram: how a student's answer is scored">
-        <div class="viz viz-lms">
-          <div class="viz-title">Scoring pipeline</div>
-          <div class="lms-inputs">
-            <div class="node"><svg class="ic"><use href="#i-file"/></svg>Student answer</div>
-            <div class="node"><svg class="ic"><use href="#i-key"/></svg>Model answer</div>
-          </div>
-          <div class="flow-arrow"><svg class="ic"><use href="#i-arrow-down"/></svg></div>
-          <div class="lms-metrics">
-            <div class="metric"><span class="m-label">SBERT · meaning</span><span class="m-bar"><i style="--w:86%"></i></span></div>
-            <div class="metric"><span class="m-label">NLTK · structure</span><span class="m-bar"><i style="--w:71%"></i></span></div>
-            <div class="metric"><span class="m-label">Keyword match</span><span class="m-bar"><i style="--w:78%"></i></span></div>
-          </div>
-          <div class="flow-arrow"><svg class="ic"><use href="#i-arrow-down"/></svg></div>
-          <div class="lms-result">
-            <div class="score"><span>Weighted score</span><strong>8.1<small>/10</small></strong></div>
-            <div class="node node-db"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="">Saved to PostgreSQL</div>
-          </div>
-          <p class="viz-note">Illustrative values</p>
         </div>
       </div>
     </article>
